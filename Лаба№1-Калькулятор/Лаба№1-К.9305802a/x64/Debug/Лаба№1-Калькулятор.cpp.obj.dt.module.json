@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Лаба№1-К.9305802a\\x64\\Debug\\Лаба№1-Калькулятор.obj",
+            "outputs": [
+                "Лаба№1-К.9305802a\\x64\\Debug\\Лаба№1-Калькулятор.cpp.obj.dt.module.json",
+                "Лаба№1-К.9305802a\\x64\\Debug\\Лаба№1-Калькулятор.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
